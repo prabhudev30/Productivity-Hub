@@ -32,3 +32,15 @@ Productivity Hub is a C-based productivity management system designed to help us
 - Modular Programming
 
 ## 📂 Project Structure
+
+## 📸 Sample Output
+==============================
+PRODUCTIVITY HUB
+Add Task
+View Tasks
+Add Habit
+View Habits
+Productivity Report
+Exit
+
+Enter your choice:
