@@ -1,14 +1,34 @@
 # Productivity Hub
 
-## Description
-A C programming project to manage tasks and habits and generate productivity reports.
+## 📌 Project Overview
+Productivity Hub is a C-based productivity management system designed to help users manage daily tasks, track habits, store notes, and generate productivity reports.
 
-## Features
-- Add tasks
-- Track habits
-- Generate reports
+## 🚀 Features
 
-## Technologies Used
+### Task Management
+- Add new tasks
+- View tasks
+- Track completed tasks
+
+### Habit Tracking
+- Create habits
+- Monitor habit completion
+- Improve daily consistency
+
+### Notes Management
+- Store important notes
+- View saved notes
+
+### Productivity Report
+- Displays task completion status
+- Shows habit progress
+- Provides productivity summary
+
+## 🛠️ Technologies Used
+
 - C Programming
 - File Handling
-- Data Structures
+- Structures
+- Modular Programming
+
+## 📂 Project Structure
