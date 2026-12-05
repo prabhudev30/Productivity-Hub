@@ -37,7 +37,21 @@ int main()
         showMenu();
 
         printf("\nEnter your choice: ");
-        scanf("%d",&choice);
+        int rc = scanf("%d",&choice);
+
+        if(rc == EOF)
+        {
+            printf("\nInput closed. Exiting.\n");
+            return 0;
+        }
+
+        if(rc != 1)
+        {
+            int ch;
+            while((ch = getchar()) != '\n' && ch != EOF) { }
+            printf("\nPlease enter a number from 1 to 5.\n");
+            continue;
+        }
 
 
         switch(choice)

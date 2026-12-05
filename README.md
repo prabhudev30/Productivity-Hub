@@ -33,6 +33,32 @@ Productivity Hub is a C-based productivity management system designed to help us
 
 ## 📂 Project Structure
 
+```
+Productivity-Hub/
+├── src/        # main.c, todo.c, habit.c, notes.c, dashboard.c, storage.c
+├── include/    # header files for each module
+├── data/       # tasks.txt, habits.txt, notes.txt (saved data)
+└── README.md
+```
+
+## ⚙️ Build and Run
+
+Requires GCC (MinGW on Windows). Run these commands from the project folder, so the program can find `data/`.
+
+**Windows**
+```
+gcc -Wall -o ProductivityHub.exe src\*.c
+ProductivityHub.exe
+```
+
+**Linux / macOS**
+```
+gcc -Wall -o productivity-hub src/*.c
+./productivity-hub
+```
+
+Prebuilt Windows binaries are published under **Releases**, not committed to the repository.
+
 ## 📸 Sample Output
 ==============================
 PRODUCTIVITY HUB
